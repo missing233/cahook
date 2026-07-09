@@ -1,0 +1,3 @@
+obj-m += cahook_core.o
+
+cahook_core-y := core/cahook_core.o

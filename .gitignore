@@ -1,0 +1,14 @@
+build/
+*.ko
+*.ko.gz
+user/cahookctl
+cahookd/cahookd
+cahookd/lib-cahook.so
+cahookd/plugins/*.so
+*.o
+*.mod.c
+*.mod
+*.cmd
+modules.order
+Module.symvers
+.tmp_versions/

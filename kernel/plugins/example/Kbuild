@@ -1,0 +1,3 @@
+obj-m += cahook_example.o
+
+cahook_example-y := plugins/example/cahook_example.o

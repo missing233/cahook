@@ -1,0 +1,7 @@
+# cahookd plugin configuration
+# One .so path per line. '#' comments and blank lines are ignored.
+# Install the real config at /etc/cahook/plugins.conf on the target device,
+# or point CAHOOK_PLUGIN_CONF=/path/to/plugins.conf at it.
+
+# SIEPON-A plugin
+# /overlay/cahook/cahook-siepon-a.so
